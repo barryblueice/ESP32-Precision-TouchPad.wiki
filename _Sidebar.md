@@ -1,2 +1,3 @@
 - [简体中文/Simplified Chinese](SC)
+    - [关于硬件](Hardwore_SC)
 - [英语/English](ENG)
