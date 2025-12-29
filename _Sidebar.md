@@ -1,5 +1,5 @@
 - 简体中文/Simplified Chinese
-    - [硬件](Hardwore_SC)
+    - [硬件](Hardware_SC)
     - 设备实现
         - [手势识别](Gesture_SC)
         - [触摸板选型](touchpad_choose_SC)
@@ -10,7 +10,7 @@
         - [优化](optimization_SC)
         - [参考资料](reference_SC)
 - 英语/English
-    - [Hardware](Hardware)
+    - [Hardware](Hardware_ENG)
     - Application
         - [Gesture Recognition](Gesture_ENG)
         - [TouchPad Choosing](touchpad_choose_ENG)
