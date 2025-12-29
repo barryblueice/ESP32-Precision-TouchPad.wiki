@@ -3,9 +3,9 @@
   - 设备实现
     - [手势识别](手势识别.md)
     - [触摸板选型](触摸板选型.md)
-    - [I2C Over HID、USB HID](I2C Over HID、USB HID.md)
+    - [I2C Over HID、USB HID](I2C%20Over%20HID%E3%80%81USB%20HID.md)
     - [ESP32](ESP32.md)
-    - [ELAN TrackPad](ELAN TrackPad.md)
+    - [ELAN TrackPad](ELAN%20TrackPad.md)
     - [HID报文与触摸事件上报](HID报文与触摸事件上报.md)
     - [优化](优化.md)
     - [参考资料](参考资料.md)
