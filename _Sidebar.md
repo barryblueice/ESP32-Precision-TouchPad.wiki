@@ -1,4 +1,4 @@
-- [简体中文/Simplified Chinese](SC)
+- 简体中文/Simplified Chinese
 - [硬件](Hardwore_SC)
 - 设备实现
     - [固件设计和实现（最重要）](Standard_SC)
@@ -8,7 +8,7 @@
     - [ELAN TrackPad](elan_trackpad_SC)
     - [HID报文与触摸事件上报](event_SC)
     - [优化](optimization_SC)
-- [英语/English](ENG)
+- 英语/English
     - [Programming](Standard_ENG)
     - [TouchPad Choosing](touchpad_choose_ENG)
     - [I2C Over HID、USB HID](I2C_USB_HID_ENG)
