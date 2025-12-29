@@ -8,6 +8,7 @@
         - [ELAN TrackPad](elan_trackpad_SC)
         - [HID报文与触摸事件上报](event_SC)
         - [优化](optimization_SC)
+        - [参考资料](reference_SC)
 - 英语/English
     - [Hardware](Hardware)
     - Application
@@ -18,3 +19,4 @@
         - [ELAN TrackPad](elan_trackpad_ENG)
         - [HID Report and Touch Event Reporting](event_ENG)
         - [Optimization](optimization_ENG)
+        - [Reference](reference_ENG)
