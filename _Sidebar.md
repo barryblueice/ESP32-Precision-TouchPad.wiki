@@ -1,7 +1,7 @@
 - 简体中文/Simplified Chinese
     - [硬件](Hardwore_SC)
     - 设备实现
-        - [固件设计和实现（最重要）](Standard_SC)
+        - [手势识别](Gesture_SC)
         - [触摸板选型](touchpad_choose_SC)
         - [I2C Over HID、USB HID](I2C_USB_HID_SC)
         - [ESP32](ESP32_SC)
@@ -11,7 +11,7 @@
 - 英语/English
     - [Hardware](Hardware)
     - Application
-        - [Programming](Standard_ENG)
+        - [Gesture Recognition](Gesture_ENG)
         - [TouchPad Choosing](touchpad_choose_ENG)
         - [I2C Over HID、USB HID](I2C_USB_HID_ENG)
         - [ESP32](ESP32_ENG)
