@@ -13,11 +13,11 @@
 - 英语
   - [Hardware](Hardware.md)
   - Application
-    - [Gesture Recognition](Gesture Recognition.md)
-    - [TouchPad Choosing](TouchPad Choosing.md)
-    - [I2C Over HID、USB HID](I2C Over HID、USB HID.md)
+    - [Gesture Recognition](Gesture%20Recognition.md)
+    - [TouchPad Choosing](TouchPad%20Choosing.md)
+    - [I2C Over HID、USB HID](I2C%20Over%20HID%20and%20USB%20HID.md)
     - [ESP32](ESP32.md)
-    - [ELAN TrackPad](ELAN TrackPad.md)
-    - [HID Report and Touch Event Reporting](HID Report and Touch Event Reporting.md)
+    - [ELAN TrackPad](About%20ELAN%20TrackPad.md)
+    - [HID Report and Touch Event Reporting](HID%20Report%20and%20Touch%20Event%20Reporting.md)
     - [Optimization](Optimization.md)
     - [Reference](Reference.md)
