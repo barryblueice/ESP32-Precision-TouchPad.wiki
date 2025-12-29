@@ -1,14 +1,14 @@
 - 简体中文
   - [硬件](硬件.md)
   - 设备实现
-    - [手势识别](手势识别.md)
-    - [触摸板选型](触摸板选型.md)
-    - [I2C Over HID、USB HID](I2C%20Over%20HID%E3%80%81USB%20HID.md)
-    - [ESP32](ESP32.md)
-    - [ELAN TrackPad](ELAN%20TrackPad.md)
-    - [HID报文与触摸事件上报](HID报文与触摸事件上报.md)
-    - [优化](优化.md)
-    - [参考资料](参考资料.md)
+    - [手势识别](手势识别)
+    - [触摸板选型](触摸板选型)
+    - [I2C Over HID、USB HID](I2C%20Over%20HID%E3%80%81USB%20HID)
+    - [ESP32](ESP32)
+    - [ELAN TrackPad](ELAN%20TrackPad)
+    - [HID报文与触摸事件上报](HID报文与触摸事件上报)
+    - [优化](优化)
+    - [参考资料](参考资料)
 
 - 英语
   - [Hardware](Hardware.md)
