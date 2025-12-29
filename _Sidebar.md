@@ -1,22 +1,23 @@
-- 简体中文/Simplified Chinese
-    - [硬件](硬件)
-    - 设备实现
-        - [手势识别](手势识别)
-        - [触摸板选型](触摸板选型)
-        - [I2C Over HID、USB HID](I2C Over HID、USB HID)
-        - [ESP32](ESP32)
-        - [ELAN TrackPad](ELAN TrackPad)
-        - [HID报文与触摸事件上报](HID报文与触摸事件上报)
-        - [优化](优化)
-        - [参考资料](参考资料)
-- 英语/English
-    - [Hardware](Hardware)
-    - Application
-        - [Gesture Recognition](Gesture Recognition)
-        - [TouchPad Choosing](TouchPad Choosing)
-        - [I2C Over HID、USB HID](I2C Over HID、USB HID)
-        - [ESP32](ESP32)
-        - [ELAN TrackPad](ELAN TrackPad)
-        - [HID Report and Touch Event Reporting](HID Report and Touch Event Reporting)
-        - [Optimization](Optimization)
-        - [Reference](Reference)
+- 简体中文
+  - [硬件](硬件.md)
+  - 设备实现
+    - [手势识别](手势识别.md)
+    - [触摸板选型](触摸板选型.md)
+    - [I2C Over HID、USB HID](I2C Over HID、USB HID.md)
+    - [ESP32](ESP32.md)
+    - [ELAN TrackPad](ELAN TrackPad.md)
+    - [HID报文与触摸事件上报](HID报文与触摸事件上报.md)
+    - [优化](优化.md)
+    - [参考资料](参考资料.md)
+
+- 英语
+  - [Hardware](Hardware.md)
+  - Application
+    - [Gesture Recognition](Gesture Recognition.md)
+    - [TouchPad Choosing](TouchPad Choosing.md)
+    - [I2C Over HID、USB HID](I2C Over HID、USB HID.md)
+    - [ESP32](ESP32.md)
+    - [ELAN TrackPad](ELAN TrackPad.md)
+    - [HID Report and Touch Event Reporting](HID Report and Touch Event Reporting.md)
+    - [Optimization](Optimization.md)
+    - [Reference](Reference.md)
