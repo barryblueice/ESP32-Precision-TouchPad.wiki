@@ -1,0 +1,2 @@
+- [简体中文/Simplified Chinese](SC)
+- [英语/English](ENG)
