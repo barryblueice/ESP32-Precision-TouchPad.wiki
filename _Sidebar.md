@@ -16,7 +16,7 @@
     - [Gesture Recognition](Gesture%20Recognition)
     - [TouchPad Choosing](TouchPad%20Choosing)
     - [I2C Over HID、USB HID](I2C%20Over%20HID%20and%20USB%20HID)
-    - [ESP32](About ESP32)
+    - [ESP32](About%20SP32)
     - [ELAN TrackPad](About%20ELAN%20TrackPad)
     - [HID Report and Touch Event Reporting](HID%20Report%20and%20Touch%20Event%20Reporting)
     - [Optimization](Optimization)
