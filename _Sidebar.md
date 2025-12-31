@@ -1,4 +1,4 @@
-- 简体中文
+- 简体中文/Simplified Chinese
   - [硬件](硬件)
   - 设备实现
     - [手势识别](手势识别)
@@ -10,7 +10,7 @@
     - [优化](优化)
     - [参考资料](参考资料)
 
-- 英语
+- 英语/English
   - [Hardware](Hardware)
   - Application
     - [Gesture Recognition](Gesture%20Recognition)
