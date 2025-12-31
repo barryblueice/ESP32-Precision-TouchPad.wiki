@@ -16,4 +16,4 @@ And fingerprint module, You can find it by searching for keywords such as FM3483
 
 Apperence still modeling by SOLIDWORKS.
 
-If actual soldering, do not solderR15, R38, R41, R42, U8.
+If actual soldering, do not solder R15, R38, R41, R42, U8.
