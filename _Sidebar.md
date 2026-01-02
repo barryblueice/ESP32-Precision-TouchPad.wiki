@@ -9,6 +9,7 @@
     - [HID报文与触摸事件上报](HID报文与触摸事件上报)
     - [优化](优化)
     - [鼠标兼容模式](鼠标兼容模式)
+    - [精确式触摸板&鼠标的模式切换](精确式触摸板&鼠标的模式切换)
     - [参考资料](参考资料)
 
 - 英语/English
@@ -22,4 +23,5 @@
     - [HID Report and Touch Event Reporting](HID%20Report%20and%20Touch%20Event%20Reporting)
     - [Optimization](Optimization)
     - [Mouse Compatible Mode](Mouse%20Compatible%20Mode)
+    - [Mode Switching between PTP Mode & Mouse Mode](Mode%20Switching%20between%20PTP%20Mode%20&%20Mouse%20Mode)
     - [Reference](Reference)
