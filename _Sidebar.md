@@ -8,6 +8,7 @@
     - [ELAN TrackPad](ELAN%20TrackPad)
     - [HID报文与触摸事件上报](HID报文与触摸事件上报)
     - [优化](优化)
+    - [鼠标兼容模式](鼠标兼容模式)
     - [参考资料](参考资料)
 
 - 英语/English
@@ -20,4 +21,5 @@
     - [ELAN TrackPad](About%20ELAN%20TrackPad)
     - [HID Report and Touch Event Reporting](HID%20Report%20and%20Touch%20Event%20Reporting)
     - [Optimization](Optimization)
+    - [Mouse Compatible Mode](Mouse%20Compatible%20Mode)
     - [Reference](Reference)
