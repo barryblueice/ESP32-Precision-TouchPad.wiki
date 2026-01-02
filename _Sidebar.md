@@ -23,5 +23,5 @@
     - [HID Report and Touch Event Reporting](HID%20Report%20and%20Touch%20Event%20Reporting)
     - [Optimization](Optimization)
     - [Mouse Compatible Mode](Mouse%20Compatible%20Mode)
-    - [Mode Switching between PTP Mode & Mouse Mode](Mode%20Switching%20between%20PTP%20Mode%20&%20Mouse%20Mode)
+    - [Mode Switching between PTP & Mouse](Mode%20Switching%20between%20PTP%20&%20Mouse)
     - [Reference](Reference)
