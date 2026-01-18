@@ -10,6 +10,7 @@
     - [优化](优化)
     - [鼠标兼容模式](鼠标兼容模式)
     - [精确式触摸板&鼠标的模式切换](精确式触摸板&鼠标的模式切换)
+    - [调优指南](调优指南)
     - [参考资料](参考资料)
 
 - 英语/English
@@ -24,4 +25,5 @@
     - [Optimization](Optimization)
     - [Mouse Compatible Mode](Mouse%20Compatible%20Mode)
     - [Mode Switching between PTP & Mouse](Mode%20Switching%20between%20PTP%20&%20Mouse)
+    - [Tuning Guidelines](Tuning%20Guidelines)
     - [Reference](Reference)
