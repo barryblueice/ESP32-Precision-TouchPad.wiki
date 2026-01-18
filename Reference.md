@@ -5,3 +5,4 @@
 5. TouchPad Implementation Guide——https://learn.microsoft.com/en-us/windows-hardware/design/component-guidelines/touchpad-implementation-guide
 6. TouchPad Protocol Implementation——https://learn.microsoft.com/en-us/windows-hardware/design/component-guidelines/touchpad-protocol-implementation
 7. TouchPad Device Bus Connectivity——https://learn.microsoft.com/en-us/windows-hardware/design/component-guidelines/touchpad-device-bus-connectivity
+8. TouchPad Tuning Guidelines——https://learn.microsoft.com/en-us/windows-hardware/design/component-guidelines/touchpad-tuning-guidelines
