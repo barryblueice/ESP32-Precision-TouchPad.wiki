@@ -27,9 +27,6 @@ Windows Registry Editor Version 5.00
 [HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\PrecisionTouchPad\LegacyControlled]
 
 [HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\PrecisionTouchPad\LegacyDevices]
-
-
-
 ```
 After importing, navigate to the following path: `HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\PrecisionTouchPad`
 
@@ -64,5 +61,7 @@ You can customize these two values according to your personal preference.
 Download [GestureSign](https://github.com/TransposonY/GestureSign/releases/latest) then customized two tap gesture:
 
 <img width="483" height="115" alt="image" src="https://github.com/user-attachments/assets/54b221b2-8da9-40b7-918b-7618d01364ad" /><br>
+
+<img width="367" height="529" alt="image" src="https://github.com/user-attachments/assets/6dbceee4-0439-4776-bbb8-cef216a6c895" /><br>
 
 <img width="402" height="356" alt="image" src="https://github.com/user-attachments/assets/9b81eb03-ac3a-4706-9e5a-9b1ffba5f8b9" />
