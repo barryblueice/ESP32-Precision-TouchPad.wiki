@@ -33,5 +33,6 @@
     - [Reference](Reference)
   - About 2.4G Wireless Mode
     - [Introduction](Introduction)
-    - [Communication%20Protocol](Communication%20Protocol)
+    - [CommunicationProtocol](Communication%20Protocol)
+    - [Protocol Communication Logic](Protocol%20Communication%20Logic)
     - [Mode Switching between PTP & Mouse Under Wireless Mode](Mode%20Switching%20between%20PTP%20&%20Mouse%20Under%20Wireless%20Mode)
