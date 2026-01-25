@@ -12,6 +12,10 @@
     - [精确式触摸板&鼠标的模式切换](精确式触摸板&鼠标的模式切换)
     - [系统调优指南](系统调优指南)
     - [参考资料](参考资料)
+  - 关于2.4G无线模式
+    - [简介](简介)
+    - [通信逻辑](通信逻辑)
+    - [无线状态下的精确式触摸板&鼠标模式切换](无线状态下的精确式触摸板&鼠标模式切换)
 
 - 英语/English
   - [Hardware](Hardware)
@@ -27,3 +31,7 @@
     - [Mode Switching between PTP & Mouse](Mode%20Switching%20between%20PTP%20&%20Mouse)
     - [System Tuning Guidelines](System%20Tuning%20Guidelines)
     - [Reference](Reference)
+  - About 2.4G Wireless Mode
+    - [Introduction](Introduction)
+    - [Communication%20Protocol](Communication%20Protocol)
+    - [Mode Switching between PTP & Mouse Under Wireless Mode](Mode%20Switching%20between%20PTP%20&%20Mouse%20Under%20Wireless%20Mode)
