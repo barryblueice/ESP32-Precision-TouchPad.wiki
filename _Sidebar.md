@@ -17,7 +17,6 @@
     - [使用说明](使用说明)
     - [通信协议简介](通信协议简介)
     - [通信逻辑](通信逻辑)
-    - [无线状态下的精确式触摸板&鼠标模式切换](无线状态下的精确式触摸板&鼠标模式切换)
 
 - 英语/English
   - [Hardware](Hardware)
@@ -38,4 +37,3 @@
     - [Setup & Configuration](Setup%20&%20Configuration)
     - [Communication Protocol](Communication%20Protocol)
     - [Protocol Communication Logic](Protocol%20Communication%20Logic)
-    - [Mode Switching between PTP & Mouse Under Wireless Mode](Mode%20Switching%20between%20PTP%20&%20Mouse%20Under%20Wireless%20Mode)
