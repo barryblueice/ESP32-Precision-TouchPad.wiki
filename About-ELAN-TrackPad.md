@@ -1,8 +1,10 @@
 Since "almost" no one has done anything in this regard (I basically haven't found any), there is very little relevant information available.
 
-First, there was the address confirmation. I wrote an address program and determined its ADDR to be 0x15 (I have no idea what 0x78 is; all subsequent developments are based on 0x15) :
+First, there was the address confirmation. I wrote an address program and determined its ADDR to be 0x15:
 
 <img width="610" height="278" alt="image" src="https://github.com/user-attachments/assets/85c5c9f3-2141-4e24-a677-43e2a274bc87" />
+
+> Although endpoint 0x78 can read HID data via test programs, it lacks an HID Descriptor. This suggests that 0x78 primarily transmits raw touchpad data, whereas 0x15 provides system-oriented, optimized data.
 
 Theoretically speaking, it's fine to directly read the received content and translate it directly at this time. However, there's a big problem from here on.
 
