@@ -1,0 +1,1 @@
+The implementation principle of Goodix touchpad is similar to that of ELAN touchpad. However, the data reported by Goodix touchpad has not undergone filtering and optimization. It needs to be optimized by the HOST end through the driver.
