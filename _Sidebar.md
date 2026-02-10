@@ -18,8 +18,8 @@
     - [通信协议简介](通信协议简介)
     - [通信逻辑](通信逻辑)
   - 关于HID Descriptor
-    - [ELAN Touchpad HID Descriptor](ELAN%20Touchpad%20HID%20Descriptor)
-    - [Goodix GT7863](Goodix%20GT7863)
+    - [ELAN TouchPad HID Descriptor](ELAN%20TouchPad)
+    - [Goodix TouchPad](Goodix%20TouchPad)
 
 - 英语/English
   - [Hardware](Hardware)
@@ -41,5 +41,5 @@
     - [Communication Protocol](Communication%20Protocol)
     - [Protocol Communication Logic](Protocol%20Communication%20Logic)
   - About HID Descriptor
-    - [ELAN Touchpad HID Descriptor](About%20ELAN%20Touchpad%20HID%20Descriptor)
-    - [Goodix GT7863](About%20Goodix%20GT7863)
+    - [ELAN Touchpad HID Descriptor](About%20ELAN%20TouchPad)
+    - [Goodix GT7863](About%20Goodix%20TouchPad)
