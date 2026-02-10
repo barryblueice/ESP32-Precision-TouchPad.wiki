@@ -111,3 +111,9 @@ static bool elan_read_descriptors() {
 | 75 08 / 95 N | Report Size / Count |
 | B1 02 / 81 02 / 81 03 | Input 或 Feature |
 | C0 | Collection end |
+
+> 每个手指的状态包括：
+> - **Tip Switch** (触碰状态)
+> - **In Range** (手指在触摸板范围内)
+> - **X/Y 坐标**
+> - **压力*
