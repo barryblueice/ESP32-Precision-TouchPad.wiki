@@ -116,4 +116,4 @@ static bool elan_read_descriptors() {
 > - **Tip Switch** (触碰状态)
 > - **In Range** (手指在触摸板范围内)
 > - **X/Y 坐标**
-> - **压力*
+> - **压力**
