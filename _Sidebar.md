@@ -21,6 +21,8 @@
   - 关于HID Descriptor
     - [ELAN TouchPad](ELAN%20TouchPad)
     - [Goodix TouchPad](Goodix%20TouchPad)
+  - DFU升级
+    - [关于DFU升级](关于DFU升级)
 
 - 英语/English
   - [Hardware](Hardware)
@@ -45,3 +47,5 @@
   - About HID Descriptor
     - [ELAN Touchpad](About%20ELAN%20TouchPad)
     - [Goodix TouchPad](About%20Goodix%20TouchPad)
+  - DFU Update
+    - [About DFU Update](About%20DFU%20Update)
