@@ -4,7 +4,7 @@ In [elan_i2c.c](https://github.com/barryblueice/ESP32-Precision-TouchPad/blob/ma
 esp_err_t elan_activate_ptp() {
     uint8_t payload[] = {
         0x05, 0x00,             // Command Register
-        0x33, 0x03,             // SET_REPORT Feature ID 03
+        0x33, 0x03,             // SET_REPORT Feature ID 03 (PTP)
         0x06, 0x00,
         0x05, 0x00,             // Usage Page: Digitizer
         0x03, 0x03, 0x00        // Value: Enable PTP Mode
@@ -19,7 +19,7 @@ By following the example, we can obtain the activation function of Mouse Mode:
 esp_err_t elan_activate_mouse() {
     uint8_t payload[] = {
         0x05, 0x00,
-        0x33, 0x03,
+        0x33, 0x01,             // SET_REPORT Feature ID 01 (Mouse)
         0x06, 0x00,
         0x05, 0x00,
         0x01, 0x00, 0x00        // Value: Enable Mouse Mode
