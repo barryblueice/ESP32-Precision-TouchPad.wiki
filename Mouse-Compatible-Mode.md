@@ -38,7 +38,7 @@ During the development process, if the USB Description of Mouse Mode and PTP Mod
 Therefore, in the project, a scheme of separating PTP Descriptor from Mouse Descriptor was adopted.
 
 > [!CAUTION]
-> This way of development is relatively simple, but the cost is that it may not support old systems well. In actual tests, Windows7 can recognize it normally, while WindowsXP reports error code 10.
+> This way of development is relatively simple. However, there might cause compatibility issues.
 
 ```c
 #define EPNUM_TP_IN    0x81
