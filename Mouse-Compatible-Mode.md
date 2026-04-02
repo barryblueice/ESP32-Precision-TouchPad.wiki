@@ -45,6 +45,8 @@ uint8_t payload[] = {
 };
 ```
 
+If the command is invalid, the touchpad will not change the report mode.
+
 ***
 
 During the development process, if the USB Description of Mouse Mode and PTP Mode is combined together, it will cause abnormal XY parsing, manifested as the system side parsing the 8-bit data sent by Mouse Mode in 16-bit mode (the PTP Descriptor contaminates the Mouse Descriptor).
