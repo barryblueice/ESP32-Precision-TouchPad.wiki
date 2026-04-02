@@ -31,6 +31,20 @@ esp_err_t elan_activate_mouse() {
 
 Default mode is also Mouse Mode, but we can switch between 2 different mode by these 2 functions, in order to adapt different host support.
 
+For other modules of PTP TouchPad, according to my personal testing, I confirmed that the command of PTP Mode activation report is the same, Mouse Mode may need a little adjustment.
+
+For example, Mouse Mode activation for Goodix TouchPad:
+
+```c
+uint8_t payload[] = {
+    0x05, 0x00,
+    0x33, 0x01,
+    0x06, 0x00,
+    0x05, 0x00,
+    0x01, 0x00, 0x00        // Value: Enable Mouse Mode
+};
+```
+
 ***
 
 During the development process, if the USB Description of Mouse Mode and PTP Mode is combined together, it will cause abnormal XY parsing, manifested as the system side parsing the 8-bit data sent by Mouse Mode in 16-bit mode (the PTP Descriptor contaminates the Mouse Descriptor).
